@@ -1,0 +1,40 @@
+<?xml version="1.0" ?>
+<TransmitterUIState>
+  <Widget class="QPushButton" name="btn_connect_1"/>
+  <Widget class="QPushButton" name="btn_start_1"/>
+  <Widget class="QPushButton" name="btn_standby_1"/>
+  <Widget class="QLineEdit" name="line_freq_1" text="101.000"/>
+  <Widget class="QPushButton" name="btn_set_freq_1"/>
+  <Widget class="QComboBox" name="combo_cal_power_1" currentIndex="2"/>
+  <Widget class="QWidget" name="qt_scrollarea_viewport"/>
+  <Widget class="QWidget" name="qt_scrollarea_hcontainer"/>
+  <Widget class="QWidget" name="qt_scrollarea_vcontainer"/>
+  <Widget class="QPushButton" name="btn_cal_power_1"/>
+  <Widget class="QComboBox" name="combo_set_power_1" currentIndex="3"/>
+  <Widget class="QWidget" name="qt_scrollarea_viewport"/>
+  <Widget class="QWidget" name="qt_scrollarea_hcontainer"/>
+  <Widget class="QWidget" name="qt_scrollarea_vcontainer"/>
+  <Widget class="QPushButton" name="btn_set_power_1"/>
+  <Widget class="QPushButton" name="btn_query_fault_1"/>
+  <Widget class="QPushButton" name="btn_query_param_1"/>
+  <Widget class="QPushButton" name="btn_connect_2"/>
+  <Widget class="QPushButton" name="btn_start_2"/>
+  <Widget class="QPushButton" name="btn_standby_2"/>
+  <Widget class="QLineEdit" name="line_freq_2" text="100.0010"/>
+  <Widget class="QPushButton" name="btn_set_freq_2"/>
+  <Widget class="QComboBox" name="combo_cal_power_2" currentIndex="4"/>
+  <Widget class="QWidget" name="qt_scrollarea_viewport"/>
+  <Widget class="QWidget" name="qt_scrollarea_hcontainer"/>
+  <Widget class="QWidget" name="qt_scrollarea_vcontainer"/>
+  <Widget class="QPushButton" name="btn_cal_power_2"/>
+  <Widget class="QComboBox" name="combo_set_power_2" currentIndex="1"/>
+  <Widget class="QWidget" name="qt_scrollarea_viewport"/>
+  <Widget class="QWidget" name="qt_scrollarea_hcontainer"/>
+  <Widget class="QWidget" name="qt_scrollarea_vcontainer"/>
+  <Widget class="QPushButton" name="btn_set_power_2"/>
+  <Widget class="QPushButton" name="btn_query_fault_2"/>
+  <Widget class="QPushButton" name="btn_query_param_2"/>
+  <Widget class="QWidget" name="qt_scrollarea_viewport"/>
+  <Widget class="QWidget" name="qt_scrollarea_hcontainer"/>
+  <Widget class="QWidget" name="qt_scrollarea_vcontainer"/>
+</TransmitterUIState>
